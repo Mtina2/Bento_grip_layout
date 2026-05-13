@@ -1,0 +1,8 @@
+.schedule_content {
+    background-color: hsl(31, 66%, 93%);
+border-radius: 20px;
+padding: 3rem;
+}
+.schedule_content span {
+    color:  hsl(254, 88%, 50%);
+}
