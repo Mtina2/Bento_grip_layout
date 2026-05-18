@@ -1,0 +1,8 @@
+.socialMedia {
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 20px;
+    padding: 3rem;
+}
+.socialMedia span {
+    color: hsl(31, 66%, 93%);
+}
